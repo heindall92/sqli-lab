@@ -1,0 +1,28 @@
+{
+  "name": "sqli-lab",
+  "version": "1.1.1",
+  "description": "SQLi Lab: laboratorio de inyección SQL para el eWPT, en un único HTML y sin red",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/engine.test.mjs tests/drills.test.mjs",
+    "test:ui": "node tests/ui.test.mjs",
+    "validar": "node scripts/validacion/validar.mjs",
+    "test:a11y": "node tests/a11y.test.mjs"
+  },
+  "private": true,
+  "keywords": ["sql-injection", "ewpt", "owasp", "wstg", "cybersecurity"],
+  "author": "Yoandy Ramírez Delgado (https://github.com/heindall92)",
+  "homepage": "https://github.com/heindall92/sqli-lab",
+  "repository": { "type": "git", "url": "git+https://github.com/heindall92/sqli-lab.git" },
+  "license": "SEE LICENSE IN LICENSE",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "lucide-static": "^1.90.0",
+    "playwright-core": "^1.66.0",
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1"
+  }
+}

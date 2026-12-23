@@ -1,0 +1,1 @@
+{ "name": "sqli-lab-validacion", "private": true, "type": "module", "description": "Contrasta el motor del lab con MySQL, PostgreSQL, SQL Server y Oracle reales (opcional, necesita Docker).", "dependencies": { "mssql": "^12.0.0", "mysql2": "^3.11.0", "oracledb": "^6.7.0", "pg": "^8.13.0" } }
