@@ -1,4 +1,4 @@
-# SQLi Lab
+<p align="center"><img src="docs/assets/cabecera.webp" alt="SQLi Lab, laboratorio de inyección SQL y seguridad web. Explota vulnerabilidades, gana acceso. Una araña mecánica con luz azul y verde." width="100%"/></p>
 
 <p align="center">
   <b>Laboratorio para aprender inyección SQL y preparar el eWPT: 83 ejercicios de un minuto para coger soltura, 34 retos con flag de usuario y de root sobre cinco motores, un asistente que dice qué falta y qué estorba mientras escribes, y la corrección de cada fallo. Un único HTML, sin servidor y sin red.</b>

@@ -4,6 +4,7 @@
 
 ### Añadido
 - «Acerca de» enlaza el código y las incidencias del repositorio.
+- Cabecera ilustrada en el README.
 - README: descarga directa, licencia y autor. `CONTRIBUTING.md`, que la licencia citaba y no existía.
 
 ### Corregido

@@ -23,7 +23,7 @@ SQLi Lab es obra de Yoandy Ramírez Delgado y no tiene licencia abierta: ver [`L
 
 ### Ilustraciones de la araña (héroe y logo)
 
-- Imágenes aportadas por el autor del proyecto, en `src/assets/`.
+- Imágenes aportadas por el autor del proyecto, en `src/assets/`. La cabecera del README, `docs/assets/cabecera.webp`, también.
 
 ## Solo para compilar y para el desarrollo (no van dentro de la aplicación)
 
