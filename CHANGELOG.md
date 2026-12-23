@@ -3,6 +3,7 @@
 ## 1.1.1 · publicación en GitHub (23-12-2026)
 
 ### Añadido
+- Web en https://heindall92.github.io/sqli-lab/, que se publica sola cuando la CI de `main` pasa.
 - «Acerca de» enlaza el código y las incidencias del repositorio.
 - Cabecera ilustrada en el README.
 - README: descarga directa, licencia y autor. `CONTRIBUTING.md`, que la licencia citaba y no existía.

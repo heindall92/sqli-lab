@@ -5,6 +5,11 @@
 </p>
 
 <p align="center">
+  <a href="https://heindall92.github.io/sqli-lab/"><img alt="Abrir SQLi Lab" src="https://img.shields.io/badge/ABRIR-heindall92.github.io%2Fsqli--lab-2E8B57?style=for-the-badge"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/heindall92/sqli-lab/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/heindall92/sqli-lab/actions/workflows/ci.yml/badge.svg"/></a>
   <img alt="Versión 1.1.1" src="https://img.shields.io/badge/versi%C3%B3n-1.1.1-2E8B57?style=flat"/>
   <a href="LICENSE"><img alt="Licencia propietaria" src="https://img.shields.io/badge/LICENCIA-propietaria-B42318?style=flat"/></a>
   <img alt="OWASP WSTG v4.2" src="https://img.shields.io/badge/OWASP-WSTG%20v4.2-000000?style=flat&logo=owasp&logoColor=white"/>
@@ -102,7 +107,8 @@
 
 | Quiero… | Hago |
 |---|---|
-| Usarlo | [Descargar el HTML](https://github.com/heindall92/sqli-lab/raw/main/dist/index.html) (guardar el enlace si se abre como texto) y abrirlo en el navegador. No hay que instalar nada |
+| Usarlo ya | [Abrir SQLi Lab](https://heindall92.github.io/sqli-lab/) en el navegador, también en el móvil |
+| Usarlo sin conexión | [Descargar el HTML](https://github.com/heindall92/sqli-lab/raw/main/dist/index.html) (guardar el enlace si se abre como texto) y abrirlo en el navegador. No hay que instalar nada |
 | Traer el código | `git clone https://github.com/heindall92/sqli-lab.git` |
 | Compilarlo | `npm install && npm run build` |
 | Probar el motor | `npm test` |
